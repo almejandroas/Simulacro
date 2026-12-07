@@ -8,37 +8,41 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body class="bg-[#0F1720]">
-    <div class="border border-transparent border-b-[#94A3B8]/50">
-    <head clas="grid grid-cols-1 border">
-        <div>
-            <h1 class="text-3xl text-white font-black text-center p-10"><a href="">Lex y Orden</a></h1>
-        </div>
-        <div class="text-center gap-10">
-            <ul class="text-white grid gap-5 p-5">
-                <li>Servicios</li>
-                <li>Galeria</li>
-                <li>Proceso</li>
-                <li>Reseñas</li>
-                <li>Contacto</li>
-            </ul>
-        </div>
+    <head >
+        <section class="flex flex-col lg:flex-row lg:justify-between" >
+            <div>
+                <h1 class="text-3xl text-white font-black text-center p-10"><a href="">Lex y Orden</a></h1>
+            </div>
+            <div class=" gap-10 text-center">
+                <ul class="text-white grid lg:flex gap-5 p-5">
+                    <li>Servicios</li>
+                    <li>Galeria</li>
+                    <li>Proceso</li>
+                    <li>Reseñas</li>
+                    <li>Contacto</li>
+                </ul>
+            </div>
+        </section>
     </head>
     <main>
-        <section class="flex flex-col text-white m-4 gap-4 py-20">
-            <div class="max-w-fit items-center bg-[#FFB347]/10 rounded-2xl p-2 border border-[#FFB347]/50 self-center">
-            <p class="text-[#FFB347] ">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</p>
+        <section class="flex flex-col text-white m-4 gap-4 py-20 lg:grid grid-cols-2 ">
+            <div class="flex flex-col gap-5">
+                <div class="max-w-fit items-center bg-[#FFB347]/10 rounded-2xl p-2 border border-[#FFB347]/50 self-center">
+                    <p class="text-[#FFB347] ">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</p>
+                </div>
+                <div class="font-bold text-6xl">
+                    <h2>Defensa estratégica respaldada por evidencia real</h2>
+                </div>
+                <div class="my-5 text-lg">
+                    <p >combinamos rigor jurídico, peritaje policial y análisis investigativo para proteger tus derechos en cada etapa del proceso legal.</p>
+                </div>
+                <button class="rounded-lg w-fit bg-[#FFB347] text-[#0F1720] p-4 font-bold hover:bg-[#FFB347]/80 hover:scale-110"><a href="">Solicitar consulta</a></button>
+                <button class="w-fit border border-amber-50/50 p-4 rounded-lg font-bold hover:scale-110"><a href="">Ver áreas clave</a></button>
             </div>
-            <div class="font-bold text-6xl">
-                <h2>Defensa estratégica respaldada por evidencia real</h2>
-            </div>
-            <div class="my-5 text-lg">
-                <p >combinamos rigor jurídico, peritaje policial y análisis investigativo para proteger tus derechos en cada etapa del proceso legal.</p>
-            </div>
-            <button class="rounded-lg w-fit bg-[#FFB347] text-[#0F1720] p-4 font-bold hover:bg-[#FFB347]/80 hover:scale-110"><a href="">Solicitar consulta</a></button>
-            <button class="w-fit border border-amber-50/50 p-4 rounded-lg font-bold hover:scale-110"><a href="">Ver áreas clave</a></button>
+            
 
-            <div class="border py-10 px-20 flex flex-col w-fit gap-10 self-center rounded-lg border-[#1A2535]/50 bg-[#1A2535] shadow-2xl">
-                <img src="img/courthouse.png" alt="courthouse" class="w-35 h-35 self-center" >
+            <div class="border py-10 px-20 flex flex-col w-fit gap-10 self-center rounded-lg border-[#1A2535]/50 bg-[#1A2535] shadow-2xl justify-self-center">
+                <img src="img/courthouse.png" alt="courthouse" class="w-35 h-35 self-center " >
                 <div>
                     <p class="text-[#FFB347] text-center font-bold text-lg ">Respaldo Legal Integral</p>
                 </div>
@@ -95,10 +99,218 @@
                 </div>
             </div>
         </section>
-        
-        <section>
 
+        <section class = "flex flex-col">
+            <div class = "flex flex-col m-5 text-white gap-5">
+                <p class="font-bold text-center text-[#FFB347]">Recorrido visual</p>
+                <h2 class="font-black text-4xl text-center">Nuestros Recursos en Acción</h2>
+                <p class="text-center">Desliza entre los cuatro ejes operativos utilizando los controles del carrusel</p>
+            </div>
+            
+            <section class="p-6 rounded-2xl items-center ">
+
+                <!-- CONTENEDOR DEL CARRUSEL -->
+                <div class="flex overflow-x-auto overflow-hidden snap-x snap-mandatory
+                            scroll-smooth gap-0">
+
+                    <!-- TARJETA 1 -->
+                    <article id="slide1"
+                        class="relative flex-none w-full snap-center
+                        bg-[#1A2535] border border-[#1A2535]/50
+                        rounded-2xl p-6 text-center shadow-xl">
+
+                        <!-- Imagen -->
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-slate-900 p-4 rounded-xl">
+                                <img src="img/courthouse.png"
+                                    class="w-14 h-14 object-contain"
+                                    alt="Sede judicial">
+                            </div>
+                        </div>
+
+                        <!-- Título -->
+                        <h2 class="text-yellow-400 font-bold mb-2">
+                            01. Sede Judicial
+                        </h2>
+
+                        <!-- Descripción -->
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Estrategia procesal sólida ante juzgados
+                            y tribunales colegiados.
+                        </p>
+
+                        <p class="text-slate-500 text-xs mt-3">
+                            Fuente: Hilary Abiyah X. (Ficticio)
+                        </p>
+
+                        <!-- Flechas -->
+                        <a href="#slide3"
+                        class="absolute left-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❮
+                        </a>
+
+                        <a href="#slide2"
+                        class="absolute right-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❯
+                        </a>
+
+                    </article>
+
+
+                    <!-- TARJETA 2 -->
+                    <article id="slide2"
+                        class="relative flex-none w-full snap-center
+                        bg-slate-800 border border-slate-700
+                        rounded-2xl p-6 text-center shadow-xl">
+
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-slate-900 p-4 rounded-xl">
+                                <img src="img/detective.png"
+                                    class="w-14 h-14 object-contain"
+                                    alt="Investigación">
+                            </div>
+                        </div>
+
+                        <h2 class="text-yellow-400 font-bold mb-2">
+                            02. Investigación de Campo
+                        </h2>
+
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Verificación de testimonios, peritajes técnicos y análisis forense.
+                        </p>
+
+                        <p class="text-slate-500 text-xs mt-3">
+                            Fuente: Hilmy Abiyyu A.
+                        </p>
+
+                        <a href="#slide1"
+                        class="absolute left-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❮
+                        </a>
+
+                        <a href="#slide3"
+                        class="absolute right-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❯
+                        </a>
+
+                    </article>
+
+
+                    <!-- TARJETA 3 -->
+                    <article id="slide3"
+                        class="relative flex-none w-full snap-center
+                        bg-slate-800 border border-slate-700
+                        rounded-2xl p-6 text-center shadow-xl">
+
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-slate-900 p-4 rounded-xl">
+                                <img src="img/handcuffs.png"
+                                    class="w-14 h-14 object-contain"
+                                    alt="Asesoría">
+                            </div>
+                        </div>
+
+                        <h2 class="text-yellow-400 font-bold mb-2">
+                            03. Control de Procedimientos
+                        </h2>
+
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Evaluación estricta de la legalidad en actuaciones e informes policiales.
+                        </p>
+
+                        <p class="text-slate-500 text-xs mt-3">
+                            Fuente: Hilmy Abiyyu A.
+                        </p>
+
+                        <a href="#slide2"
+                        class="absolute left-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❮
+                        </a>
+
+                        <a href="#slide4"
+                        class="absolute right-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❯
+                        </a>
+
+                    </article>
+                    <article id="slide4"
+                        class="relative flex-none w-full snap-center
+                        bg-slate-800 border border-slate-700
+                        rounded-2xl p-6 text-center shadow-xl">
+
+                        <div class="flex justify-center mb-4">
+                            <div class="bg-slate-900 p-4 rounded-xl">
+                                <img src="img/policeman.png"
+                                    class="w-14 h-14 object-contain"
+                                    alt="Asesoría">
+                            </div>
+                        </div>
+
+                        <h2 class="text-yellow-400 font-bold mb-2">
+                        04. Garantías y Debido Proceso
+                        </h2>
+
+                        <p class="text-slate-300 text-sm leading-relaxed">
+                            Protección efectiva de derechos fundamentales desde el primer minuto.
+                        </p>
+
+                        <p class="text-slate-500 text-xs mt-3">
+                            Fuente: Hilmy Abiyyu A.
+                        </p>
+
+                        <a href="#slide3"
+                        class="absolute left-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❮
+                        </a>
+
+                        <a href="#slide1"
+                        class="absolute right-2 top-1/2 -translate-y-1/2
+                        bg-slate-950/80 text-white rounded-full
+                        w-9 h-9 flex items-center justify-center">
+                            ❯
+                        </a>
+
+                    </article>
+
+                </div>
+
+                <!-- INDICADORES -->
+                <div class="flex justify-center gap-2 mt-5">
+
+                    <a href="#slide1"
+                    class="w-2.5 h-2.5 rounded-full bg-yellow-400">
+                    </a>
+
+                    <a href="#slide2"
+                    class="w-2.5 h-2.5 rounded-full bg-slate-600">
+                    </a>
+
+                    <a href="#slide3"
+                    class="w-2.5 h-2.5 rounded-full bg-slate-600">
+                    </a>
+
+                    <a href="#slide4"
+                    class="w-2.5 h-2.5 rounded-full bg-slate-600">
+                    </a>
+                </div>
+
+            </section>
         </section>
+
 
 
     </main>
